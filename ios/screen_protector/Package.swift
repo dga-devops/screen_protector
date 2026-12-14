@@ -9,15 +9,7 @@ let package = Package(
     products: [
         .library(name: "screen-protector", targets: ["screen_protector"])
     ],
-    dependencies: [
-        .package(url: "https://github.com/prongbang/ScreenProtectorKit.git", exact: "1.5.1"),
-    ],
     targets: [
-        .target(
-            name: "screen_protector",
-            dependencies: [
-                .product(name: "ScreenProtectorKit", package: "ScreenProtectorKit")
-            ]
-        )
+        .target(name: "screen_protector")
     ]
 )

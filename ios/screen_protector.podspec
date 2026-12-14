@@ -19,7 +19,8 @@ This is a forked version with VoiceOver accessibility fix for iOS.
   s.license          = { :file => '../LICENSE' }
   s.author           = 'prongbang'
   s.source           = { :path => '.' }
-  s.source_files     = 'Classes/**/*'
+  s.source_files     = 'Classes/**/*', 'screen_protector/Sources/screen_protector/*.swift'
+  s.exclude_files    = 'screen_protector/Sources/screen_protector/ScreenProtectorPlugin.swift'
   s.dependency       'Flutter'
   # No ScreenProtectorKit dependency - using custom AccessibleScreenPreventer instead
   s.platform         = :ios, '12.0'
